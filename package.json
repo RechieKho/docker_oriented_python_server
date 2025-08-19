@@ -6,8 +6,9 @@
   "scripts": {
     "compile": "tsc",
     "pyinstall": "npm run compile && node ./scripts.gen.local/pyinstall.js",
+    "pydev": "npm run compile && node ./scripts.gen.local/pydev.js",
     "pystart": "npm run compile && node ./scripts.gen.local/pystart.js",
-    "pydev": "npm run pystart -- --debug"
+    "serve": "npm run compile && node ./scripts.gen.local/serve.js"
   },
   "keywords": [],
   "author": "",
@@ -19,5 +20,7 @@
   },
   "dependencies": {
     "dotenv": "^17.2.1"
-  }
+  },
+  "containerPort": 9090,
+  "hostPort": 9090
 }
